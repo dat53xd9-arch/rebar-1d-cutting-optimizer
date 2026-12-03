@@ -1,0 +1,5 @@
+openpyxl>=3.1.2
+matplotlib>=3.8.0
+# Optional exact MILP accelerators (auto-detected if installed; script runs zero-dep without them):
+# ortools>=9.10
+# scipy>=1.13
