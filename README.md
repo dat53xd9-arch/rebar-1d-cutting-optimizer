@@ -4,6 +4,9 @@ Reduce reinforcement steel, structural section, aluminum extrusion, and pipe cut
 
 Designed for **Structural Contractors, Steel Detailers, Rebar Fabricators, and Quantity Surveyors** across Australia (`AS/NZS 4671`), the UK (`BS 8666`), Singapore (`SS 560`), and global Metric markets.
 
+> **Try Online Free (No Install):** [Free 1D Rebar Cutting Optimizer Web Tool](https://dat53xd9-arch.github.io/aec-engineering-calculators/#rebar-optimizer)
+> **Want Unlimited Rows + Zero-Python Offline App + Metric & US Imperial (`20ft/40ft`, `#3–#11`) + Printable A4 Shop-Floor Cut Cards?** → [**Get PRO v1.1 Instant Download ($29)**](https://buy.polar.sh/polar_cl_R9cUEoqqpzDx6vg0GOeUJP4K2YyHy3eW3Eg702BjrG8) | [**3x Metric BOQ Master Kit PRO ($39)**](https://buy.polar.sh/polar_cl_WTo3gTam2fqsdGnq2nmJWfJv5EwnTXUTJchGx1ugh0l)
+
 ---
 
 ## Visual Output Preview
